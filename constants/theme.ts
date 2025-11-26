@@ -5,25 +5,39 @@
 
 import { Platform } from 'react-native';
 
-const tintColorLight = '#0a7ea4';
-const tintColorDark = '#fff';
+const tintColorLight = '#9C27B0'; // Purple
+const tintColorDark = '#9C27B0'; // Purple
 
 export const Colors = {
   light: {
-    text: '#11181C',
-    background: '#fff',
+    text: '#ECEDEE',
+    background: '#151718', // Dark background
     tint: tintColorLight,
-    icon: '#687076',
-    tabIconDefault: '#687076',
+    icon: '#9BA1A6',
+    tabIconDefault: '#9BA1A6',
     tabIconSelected: tintColorLight,
+    purple: '#9C27B0',
+    purpleDark: '#7B1FA2',
+    purpleLight: '#BA68C8',
+    button: '#9C27B0',
+    buttonPressed: '#7B1FA2',
+    card: '#1E1E1E',
+    cardDark: '#2A2A2A',
   },
   dark: {
     text: '#ECEDEE',
-    background: '#151718',
+    background: '#151718', // Dark background
     tint: tintColorDark,
     icon: '#9BA1A6',
     tabIconDefault: '#9BA1A6',
     tabIconSelected: tintColorDark,
+    purple: '#9C27B0',
+    purpleDark: '#7B1FA2',
+    purpleLight: '#BA68C8',
+    button: '#9C27B0',
+    buttonPressed: '#7B1FA2',
+    card: '#1E1E1E',
+    cardDark: '#2A2A2A',
   },
 };
 
@@ -31,8 +45,8 @@ export const Fonts = Platform.select({
   ios: {
     /** iOS `UIFontDescriptorSystemDesignDefault` */
     sans: 'system-ui',
-    /** iOS `UIFontDescriptorSystemDesignSerif` */
-    serif: 'ui-serif',
+    /** Source Serif Pro */
+    serif: 'Source Serif Pro',
     /** iOS `UIFontDescriptorSystemDesignRounded` */
     rounded: 'ui-rounded',
     /** iOS `UIFontDescriptorSystemDesignMonospaced` */
@@ -40,13 +54,13 @@ export const Fonts = Platform.select({
   },
   default: {
     sans: 'normal',
-    serif: 'serif',
+    serif: 'Source Serif Pro',
     rounded: 'normal',
     mono: 'monospace',
   },
   web: {
     sans: "system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif",
-    serif: "Georgia, 'Times New Roman', serif",
+    serif: "'Source Serif Pro', Georgia, 'Times New Roman', serif",
     rounded: "'SF Pro Rounded', 'Hiragino Maru Gothic ProN', Meiryo, 'MS PGothic', sans-serif",
     mono: "SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', 'Courier New', monospace",
   },

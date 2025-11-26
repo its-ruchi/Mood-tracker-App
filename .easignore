@@ -1,0 +1,18 @@
+# Files and directories to exclude from EAS build uploads
+node_modules
+.git
+.gitignore
+.vscode
+__tests__
+*.log
+coverage
+.expo
+.expo-shared
+**/*.map
+**/*.tsbuildinfo
+web-build
+**/android
+**/ios
+.DS_Store
+yarn.lock
+package-lock.json
