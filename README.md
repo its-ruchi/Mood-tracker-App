@@ -1,4 +1,4 @@
-Daily Mood Tracker
+Daily Mood Tracker --
 Daily Mood Tracker is a polished, responsive mood journaling app built with Expo, React Native, and TypeScript. It enables users to quickly log a primary emotion, select sub-emotions (chips), write a short journal entry, and view recent entries — all with a consistent, mobile-first design and local persistence for offline use.
 
 Features
